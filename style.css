@@ -1,0 +1,90 @@
+nav{
+    /* border: 1px solid #ff0000; */
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color:#bd3636;
+}
+.logo.menu{
+    /* border: 1px solid red; */
+    margin: 2px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: hwb(90 9% 90%);
+
+}
+.menu ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+}
+.menu ul li {
+    list-style: none;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:yellow;
+}
+.banner{
+   background: url('./images/Capture.PNG');
+   height: 400px;
+   /* margin: 300px; */
+   /* padding: 20px; */
+   /* border:  2px solid rgb(255, 0, 0); */
+   background-repeat: no-repeat;
+   /* background-size: contain; */
+   /* border-left: 20px; */
+   background-position: center;
+   background-size: cover;
+}
+.card{
+    width: 300px;
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+
+}
+.pro-img img{
+    width: 300px;
+    border-radius: 10px;
+    
+}
+.product-card{
+    display: flex;
+}
+#boro{
+    color: #ff0000;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+button{
+    background-color: hsl(258, 98%, 50%);
+    color: white;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+}
+button:hover{
+    background-color:#754d4d;
+    color: red;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+}
+.dijain{
+    text-align: center;
+    color: hsl(0, 100%, 50%);
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.sss,.mmm {
+    color: #2414ff;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
